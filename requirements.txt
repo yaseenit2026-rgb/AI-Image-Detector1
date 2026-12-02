@@ -4,3 +4,4 @@ flask-mail
 gunicorn
 numpy
 Pillow
+ai-edge-litert
